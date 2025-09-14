@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+    <div class="background"></div>
+    <div class="container">
+        <div class="search">
+            <input type="search" placeholder="Enter city name " spellcheck="false">
+            <button><img src="/assets/search.png"></button>
+        </div>
+
+        <div class="error" id="error">
+            <p>Invalid city name</p>
+        </div>
+
+        <div class="weather" id="weather">
+            <div class="weather-icon">
+                <img id="weatherIcon" src="/assets/clear.png">
+            </div>
+
+            <div class="temp">
+                <p>22°C</p>
+            </div>
+
+            <div class="city">
+                <p>Mumbai</p>
+            </div>
+
+
+            <div class="details">
+                <div class="Humidity">
+                    <img src="/assets/humidity.png">
+                    <p class="humidity">64%</p>
+                    <span>Humidity</span>
+                </div>
+                <div class="wind">
+                    <img src="/assets/wind.png">
+                    <p class="wind-speed">100km/h</p>
+                    <span>Wind Speed</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+
+    <script src="script.js"></script>
+</body>
+
+</html>

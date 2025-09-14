@@ -1,0 +1,138 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    width: 100%;
+}
+
+.background {
+    background-image: url(https://wallpapercave.com/wp/wp8403192.jpg);
+    position: absolute;
+    filter: blur(3px);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    z-index: -1;
+    min-height: 100vh;
+    margin-top: -100px;
+    background-repeat: no-repeat;
+}
+
+.container {
+    background-image: url(https://cdn.dribbble.com/users/925716/screenshots/3333720/attachments/722375/night.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    background-position: center;
+    color: #fff;
+    border: 0px solid rgba(255, 255, 255, 0.692);
+    outline: none;
+    margin: 100px auto 0;
+    padding: 40px 35px;
+    width: 30%;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.search {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.search input {
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    padding: 10px;
+    width: 90%;
+}
+
+button {
+    background-color: transparent;
+    border: none;
+    outline: none;
+}
+
+button img {
+    width: 60%;
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    outline: none;
+}
+
+.weather {
+    width: 100%;
+    display: none;
+}
+
+.weather-icon img {
+    width: 50%;
+}
+
+.temp {
+    font-size: 45px;
+}
+
+.city {
+    font-size: 25px;
+}
+
+.details {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+    align-items: center;
+}
+
+.details img {
+    width: 50px;
+    margin-bottom: 10px;
+}
+
+.error{
+    color: rgb(255, 65, 65);
+    display: none;
+}
+
+@media screen and (max-width:1100px) {
+    .temp {
+        font-size: 30px;
+    }
+
+    .details img {
+        width: 35px;
+    }
+
+    .city {
+        font-size: 40px;
+    }
+
+    .container {
+        width: 40%;
+    }
+
+}
+
+@media screen and (max-width:850px) {
+    .container {
+        width: 45%;
+    }
+
+    .temp {
+        font-size: 20px;
+    }
+
+    .city {
+        font-size: 30px;
+    }
+}
